@@ -1,10 +1,10 @@
-echo "# Positivus - FrontEnd Project
+# Positivus - FrontEnd Project
 
 Веб-сайт проекта Positivus с современным дизайном и адаптивной версткой.
 
 ## 🌐 Сайт онлайн
 
-**Ссылка на сайт:** https://ваш-username.github.io/positivus-frontend/
+**Ссылка на сайт:** https://vlad-ryad.github.io/positivus-frontend/
 
 ## 🛠️ Технологии
 
